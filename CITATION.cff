@@ -30,3 +30,7 @@ authors:
     family-names: "Alizadeh"
     email: "parham@ainativeoffice.org"
     affiliation: "North Castle Ventures"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21650157"
+    description: "Concept DOI — always resolves to the latest version."

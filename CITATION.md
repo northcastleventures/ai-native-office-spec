@@ -17,16 +17,17 @@ canonical: "https://www.ainativeoffice.org/cite/"
   number      = {v0.5.1},
   year        = {2026},
   url         = {https://www.ainativeoffice.org/},
+  doi         = {10.5281/zenodo.21650157},
   note        = {Revised 2026-07-22}
 }
 
 ## APA 7th edition
 
-Walsh, T., & Alizadeh, P. (2026). The AI-Native Office: The Room as the Machine (Version 0.5.1) [Draft specification]. The AI-Native Office. https://www.ainativeoffice.org/
+Walsh, T., & Alizadeh, P. (2026). The AI-Native Office: The Room as the Machine (Version 0.5.1) [Draft specification]. The AI-Native Office. https://doi.org/10.5281/zenodo.21650157
 
 ## Chicago 17th edition
 
-Walsh, Timothy, and Parham Alizadeh. "The AI-Native Office: The Room as the Machine." Version 0.5.1. Draft specification. The AI-Native Office, 2026. https://www.ainativeoffice.org/.
+Walsh, Timothy, and Parham Alizadeh. "The AI-Native Office: The Room as the Machine." Version 0.5.1. Draft specification. The AI-Native Office, 2026. https://doi.org/10.5281/zenodo.21650157
 
 ## IEEE
 
@@ -66,3 +67,7 @@ authors:
     family-names: "Alizadeh"
     email: "parham@ainativeoffice.org"
     affiliation: "North Castle Ventures"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21650157"
+    description: "Concept DOI — always resolves to the latest version."
