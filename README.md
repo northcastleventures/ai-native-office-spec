@@ -47,4 +47,12 @@ The institutions best positioned to leverage frontier AI — regulated banks, la
 
 ## Citation
 
-If you reference this work, please cite it. See [CITATION.md](./CITATION.md), or the machine-readable `CITATION.cff` in the app root.
+If you reference this work, please cite it. See [CITATION.md](./CITATION.md) for BibTeX and prose formats, or [`CITATION.cff`](./CITATION.cff) for the machine-readable record that GitHub and Zenodo read.
+
+## Licence
+
+Copyright © 2026 Timothy Walsh and Parham Alizadeh.
+
+This specification is licensed under the Creative Commons Attribution 4.0 International Licence ([CC-BY-4.0](./LICENSE)). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit, link to the licence, and indicate whether changes were made.
+
+Attribute as: *The Room as the Machine*, https://www.ainativeoffice.org/
