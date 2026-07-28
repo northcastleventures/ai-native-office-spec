@@ -5,6 +5,7 @@ version: "0.5.1"
 date-released: "2026-07-22"
 url: "https://www.ainativeoffice.org/"
 repository-code: "https://github.com/ainativeoffice/ai-native-office-spec"
+doi: "10.5281/zenodo.21650157"
 type: software
 license: CC-BY-4.0
 keywords:
