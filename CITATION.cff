@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you reference this specification, please cite it as below."
+title: "The AI-Native Office: The Room as the Machine"
+version: "0.5.1"
+date-released: "2026-07-22"
+url: "https://www.ainativeoffice.org/"
+repository-code: "https://github.com/ainativeoffice/ai-native-office-spec"
+type: software
+license: CC-BY-4.0
+keywords:
+  - AI-native office
+  - agentic office
+  - sovereign compute
+  - on-premises inference
+  - zero egress
+  - data sovereignty
+  - edge inference
+  - ambient intelligence
+  - commercial real estate
+  - regulated industries
+  - Model Context Protocol
+abstract: >-
+  The institutions best positioned to leverage frontier AI — regulated banks, law firms, healthcare systems, and the firms that serve them — are precisely the institutions least able to use it as delivered. Data residency obligations, model governance requirements, and the fundamental exposure of routing sensitive inference through shared hyperscaler infrastructure have created a structural ceiling on enterprise AI adoption. The AI-Native Office removes that ceiling by defining a new commercial real estate asset class: a sovereign, on-premises compute node built within a Class-A office environment, acoustically hardened to STC 55 and powered by tenant-owned inference silicon. Ambient multimodal data is ingested and processed locally — never crossing a public network boundary — delivering absolute data sovereignty, zero egress cost, and deterministic AI inference at the point where collaboration actually happens.
+authors:
+  - given-names: "Timothy"
+    family-names: "Walsh"
+    email: "tw@ainativeoffice.org"
+    affiliation: "TruCast"
+  - given-names: "Parham"
+    family-names: "Alizadeh"
+    email: "parham@ainativeoffice.org"
+    affiliation: "North Castle Ventures"
