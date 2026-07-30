@@ -33,7 +33,6 @@ This specification is an open technical standard under active development. Contr
 
 To request a technical briefing, begin a tenant inquiry, or submit an edge-case for the RFC specification, contact the architectural principals:
 
-[ PGP Public Key Block Available Upon Request ]
 Location: Armonk, NY Reference Node
 Routing: rfc-review@ainativeoffice.org
 Principal: Timothy Walsh
