@@ -51,7 +51,7 @@ If you reference this work, please cite it. See [CITATION.md](./CITATION.md) for
 
 ## Licence
 
-Copyright © 2026 Timothy Walsh and Parham Alizadeh.
+Copyright © 2026 North Castle Ventures LLC. Authors: Timothy Walsh and Parham Alizadeh (see [CITATION.cff](./CITATION.cff)).
 
 This specification is licensed under the Creative Commons Attribution 4.0 International Licence ([CC-BY-4.0](./LICENSE)). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit, link to the licence, and indicate whether changes were made.
 
